@@ -1,6 +1,7 @@
 Welcome to the A-Thousand-Miles wiki!
 
-Proposal: 
+## Proposal 
+
 [Background and Overview]()
 
 [Functionality and MVP]()
