@@ -6,7 +6,7 @@ Welcome to the A-Thousand-Miles wiki!
 
 [Functionality and MVP](https://github.com/chayacohen/A-Thousand-Miles/wiki/Functionality-and-MVP)
 
-[Technologies and Technical Challenges]()
+[Technologies and Technical Challenges](https://github.com/chayacohen/A-Thousand-Miles/wiki/Technologies)
 
 [Group Members and Work Breakdown]()
 
