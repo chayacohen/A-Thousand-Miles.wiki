@@ -1,0 +1,8 @@
+- MongoDB
+- Express
+- React
+- Node.js
+- Javascript
+- HTML
+- CSS
+- Google MAPS/PLACES API
