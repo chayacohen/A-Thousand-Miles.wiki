@@ -4,7 +4,7 @@ Welcome to the A-Thousand-Miles wiki!
 
 [Background and Overview](https://github.com/chayacohen/A-Thousand-Miles/wiki/Background-and-Overview)
 
-[Functionality and MVP]()
+[Functionality and MVP](https://github.com/chayacohen/A-Thousand-Miles/wiki/Functionality-and-MVP)
 
 [Technologies and Technical Challenges]()
 
