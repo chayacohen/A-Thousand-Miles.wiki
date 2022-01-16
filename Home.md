@@ -8,5 +8,5 @@ Welcome to the A-Thousand-Miles wiki!
 
 [Technologies and Technical Challenges](https://github.com/chayacohen/A-Thousand-Miles/wiki/Technologies)
 
-[Group Members and Work Breakdown]()
+[Group Members and Work Breakdown](https://github.com/chayacohen/A-Thousand-Miles/wiki/Timeline-&-Group-Breakdown)
 
