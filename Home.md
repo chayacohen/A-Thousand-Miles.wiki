@@ -2,7 +2,7 @@ Welcome to the A-Thousand-Miles wiki!
 
 ## Proposal 
 
-[Background and Overview]()
+[Background and Overview](https://github.com/chayacohen/A-Thousand-Miles/wiki/Background-and-Overview)
 
 [Functionality and MVP]()
 
